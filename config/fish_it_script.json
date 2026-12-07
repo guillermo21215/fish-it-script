@@ -1,0 +1,7 @@
+{
+  "package": "fish-it-script",
+  "target": "Fish It!",
+  "version": "v2.6.1",
+  "arch": "x86_64",
+  "salt": "eff8ef"
+}
